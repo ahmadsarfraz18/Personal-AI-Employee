@@ -1,0 +1,170 @@
+# AI Employee - Git Ignore
+# Files and directories to exclude from version control
+
+# ============================================================
+# SECURITY - NEVER COMMIT THESE
+# ============================================================
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+!.env.template
+
+# Credentials and tokens
+*.credentials.json
+token.json
+*secrets*
+*password*
+*api_key*
+
+# Session files
+*.session
+session/
+sessions/
+whatsapp_session/
+
+# Private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ============================================================
+# LOGS & DATA
+# ============================================================
+
+# Log files (keep structure, ignore content)
+*.log
+logs/*.log
+logs/*.json
+
+# Large data files
+*.csv
+data/
+datasets/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ============================================================
+# OBSIDIAN VAULT (Keep structure, ignore content)
+# ============================================================
+
+# Vault content (user data, not code)
+ai_employee_vault/Inbox/*
+!ai_employee_vault/Inbox/.gitkeep
+
+ai_employee_vault/Needs_Action/*
+!ai_employee_vault/Needs_Action/.gitkeep
+
+ai_employee_vault/In_Progress/*
+!ai_employee_vault/In_Progress/.gitkeep
+
+ai_employee_vault/Done/*
+!ai_employee_vault/Done/.gitkeep
+
+ai_employee_vault/Pending_Approval/*
+!ai_employee_vault/Pending_Approval/.gitkeep
+
+ai_employee_vault/Approved/*
+!ai_employee_vault/Approved/.gitkeep
+
+ai_employee_vault/Plans/*
+!ai_employee_vault/Plans/.gitkeep
+
+ai_employee_vault/Logs/*
+!ai_employee_vault/Logs/.gitkeep
+
+# Obsidian workspace settings (personal)
+ai_employee_vault/.obsidian/workspace*
+ai_employee_vault/.obsidian/plugins/
+
+# ============================================================
+# IDE & EDITOR
+# ============================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# Emacs
+*~
+\#*\#
+
+# Vim
+*.swp
+*.swo
+
+# ============================================================
+# OS FILES
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================================
+# HACKATHON SPECIFIC
+# ============================================================
+
+# Processed files tracking (regenerated)
+logs/processed_files.json
+
+# Claude Code local storage
+.claude/
+
+# Temporary test files
+test_*.txt
+test_*.md

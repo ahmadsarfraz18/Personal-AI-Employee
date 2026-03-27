@@ -1,0 +1,52 @@
+# AI Employee Vault - Git Ignore
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*
+*.key
+*.pem
+*.p12
+
+# Session files and credentials
+credentials.json
+token.json
+*.session
+session/
+sessions/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Obsidian
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# Logs (keep structure, ignore content)
+Logs/*.json
+Logs/*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large binaries
+*.pdf
+*.zip
+*.tar.gz
+*.mp4
